@@ -1,9 +1,69 @@
+
+# Environment variables and secrets
 .env
+.env.*
+!.env.example
+
+# Python
 __pycache__/
 *.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+.pytype/
+.tox/
+.nox/
+
+# Virtual environments
 .venv/
+venv/
+env/
+ENV/
+
+# Node.js
 node_modules/
 dist/
-private_uploads/
+npm-debug.log*
+
+# Build and packaging
+build/
+develop-eggs/
+downloads/
+eggs/
+.eggs/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+MANIFEST
+
+# Databases and uploaded files
 *.db
-.pytest_cache/
+*.sqlite3
+private_uploads/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.idea/
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.bak
+tempCodeRunnerFile.py
+
+# Testing
+.hypothesis/
+.cache/
