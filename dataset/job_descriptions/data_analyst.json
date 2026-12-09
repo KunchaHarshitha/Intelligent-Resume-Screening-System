@@ -1,0 +1,8 @@
+{
+  "title": "Junior Data Analyst",
+  "description": "We are looking for a junior data analyst to prepare and analyze datasets, build clear reports, and collaborate with product and operations teams. The role uses Python, SQL, pandas, Excel, and data visualization. Candidates should communicate findings clearly and document repeatable analysis. A bachelor's degree in computer science, statistics, mathematics, or a related field is preferred.",
+  "required_skills": ["Python", "SQL", "pandas", "Excel"],
+  "preferred_skills": ["Machine Learning", "Git", "Communication"],
+  "experience_years": 1,
+  "education": "Bachelor"
+}
